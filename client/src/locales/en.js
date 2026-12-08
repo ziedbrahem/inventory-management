@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -106,6 +107,19 @@ export default {
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
+    submittedOrders: {
+      title: 'Submitted Orders',
+      empty: 'No restocking orders have been submitted yet',
+      submittedDate: 'Submitted',
+      items: 'Items',
+      total: 'Total',
+      leadTime: 'Lead Time',
+      expectedDelivery: 'Expected Delivery',
+      status: 'Status',
+      statusSubmitted: 'Submitted',
+      days: '{count} days',
+      moreItems: '+{count} more'
+    },
     totalOrders: 'Total Orders',
     totalRevenue: 'Total Revenue',
     avgOrderValue: 'Avg Order Value',
@@ -309,6 +323,41 @@ export default {
     english: 'English',
     japanese: 'Japanese',
     selectLanguage: 'Select Language'
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan a restocking order within your budget',
+    budget: 'Budget',
+    budgetHint: 'Drag to set the maximum you want to spend',
+    recommendations: 'Recommended Items',
+    empty: 'No items can be restocked with this budget',
+    table: {
+      select: 'Select',
+      sku: 'SKU',
+      name: 'Product',
+      trend: 'Trend',
+      needed: 'Needed',
+      quantity: 'Quantity',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time (days)'
+    },
+    summary: {
+      selectedItems: 'Selected Items',
+      selectedTotal: 'Selected Total',
+      remaining: 'Remaining Budget',
+      delivery: 'Estimated delivery in {count} days',
+      noDelivery: 'No items selected'
+    },
+    overBudget: 'The selected total exceeds your budget. Reduce quantities or deselect items.',
+    placeOrder: 'Place Order',
+    placing: 'Placing order...',
+    success: 'Order {orderNumber} submitted. Total {total}, expected delivery {date}.',
+    viewOrders: 'View orders',
+    errorLoad: 'Failed to load recommendations',
+    errorSubmit: 'Failed to place order'
   },
 
   // Common
